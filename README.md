@@ -10,7 +10,7 @@ matter visible on your desktop while you work: no accounts, no cloud, no AI, no 
   <img alt="License" src="https://img.shields.io/badge/license-MIT-green">
 </p>
 
-> **Install:** [Microsoft Store](<STORE_LISTING_URL>) &nbsp;·&nbsp; **Build from source:** [see below](#build-from-source)
+> **Install:** [Microsoft Store](https://apps.microsoft.com/detail/9nchl1x2psks) &nbsp;·&nbsp; **Build from source:** [see below](#build-from-source)
 
 ![Silent Progress overlay on the desktop](marketing/store-screenshots-final/01-goals-without-the-noise.png)
 
@@ -94,7 +94,7 @@ A few problems that were more interesting than they look:
 
 ## Install
 
-**Microsoft Store (recommended):** [Silent Progress](<STORE_LISTING_URL>). Store
+**Microsoft Store (recommended):** [Silent Progress](https://apps.microsoft.com/detail/9nchl1x2psks). Store
 distribution is signed by Microsoft, installs cleanly, and updates automatically.
 
 ## Build from source
