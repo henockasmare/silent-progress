@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>SilentProgress</AssemblyName>
+    <RootNamespace>AmbientGoals</RootNamespace>
+    <Product>Silent Progress</Product>
+    <AssemblyTitle>Silent Progress</AssemblyTitle>
+    <PackageId>SilentProgress</PackageId>
+    <Version>0.1.0</Version>
+    <AssemblyVersion>0.1.0.0</AssemblyVersion>
+    <FileVersion>0.1.0.0</FileVersion>
+    <Authors>Henock Asmare</Authors>
+    <Description>A minimal ambient goal tracker for Windows.</Description>
+    <Copyright>Copyright &#x00A9; 2026 Henock Asmare</Copyright>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\Brand\AmbientGoals.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Brand\AmbientGoals.Tray.ico" />
+  </ItemGroup>
+</Project>

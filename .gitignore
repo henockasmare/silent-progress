@@ -1,0 +1,20 @@
+bin/
+obj/
+dist/
+.dotnet-home/
+.agents/
+.codex/
+.vs/
+.idea/
+*.user
+*.suo
+*.log
+*.appxsym
+*.msix
+*.msixupload
+*.pfx
+*.p12
+*.cer
+
+# Large 4K wallpaper source assets (not used in README; keep repo lean)
+marketing/assets/*-4k.png
