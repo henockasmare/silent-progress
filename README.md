@@ -1,7 +1,7 @@
 # Silent Progress
 
 **An extremely minimalist goal overlay for Windows.** It keeps the few goals that
-matter visible on your desktop while you work — no accounts, no cloud, no AI, no bloat.
+matter visible on your desktop while you work: no accounts, no cloud, no AI, no bloat.
 
 <p align="left">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white">
@@ -20,12 +20,12 @@ Most productivity apps grow into dashboards, databases, and AI assistants. To ch
 a goal you open another tab, log into another account, and scroll past another feed.
 Silent Progress does the opposite: a small translucent panel lives quietly on your
 desktop showing only your active goals and their progress. It is a persistent visual
-reminder, not a task manager — deliberately.
+reminder, not a task manager, by design.
 
-- **Local-first** — every goal lives in a single JSON file on your machine. No account, no server, no telemetry.
-- **Calm by design** — a translucent panel with light/dark themes, adjustable opacity, and subtle animation.
-- **Always there, never in the way** — drag it anywhere, pin it on top, or hide it with a global hotkey.
-- **Native** — a real C#/.NET 8 WPF application, not a web wrapper.
+- **Local-first.** Every goal lives in a single JSON file on your machine. No account, no server, no telemetry.
+- **Calm by design.** A translucent panel with light/dark themes, adjustable opacity, and subtle animation.
+- **Always there, never in the way.** Drag it anywhere, pin it on top, or hide it with a global hotkey.
+- **Native.** A real C#/.NET 8 WPF application, not a web wrapper.
 
 ## Screenshots
 
@@ -40,15 +40,15 @@ reminder, not a task manager — deliberately.
 ## Features
 
 - Translucent, always-available goal panel that animates in and stays out of the way
-- Inline editing of goal names and step counts — no dialogs
+- Inline editing of goal names and step counts, no dialogs
 - Step-based progress with live percentage
 - Add, edit, delete, and quick one-tap progress updates
 - Pin toggle for always-on-top behavior
 - System tray integration with `Ctrl+Alt+G` global show/hide hotkey
 - Minimalist light and dark themes with adjustable opacity
 - Remembers goals, theme, pin state, and panel position between sessions
-- **Opt-in** "start with Windows" — off by default, never silently enabled
-- Single-instance protection — a second launch re-activates the existing window
+- **Opt-in** "start with Windows": off by default, never silently enabled
+- Single-instance protection: a second launch re-activates the existing window
 
 ## Architecture
 
@@ -83,13 +83,13 @@ A few problems that were more interesting than they look:
   toggles it.
 - **Single-instance protection.** A per-user/session named mutex ensures only one
   overlay, tray icon, and hotkey registration exist. A second launch signals the
-  running instance to show and activate itself — even when it's hidden in the tray —
+  running instance to show and activate itself, even when it's hidden in the tray,
   then exits before constructing any UI, with a short handoff window to cover the
   case where the original process is already exiting.
 - **Two startup mechanisms, one behavior.** The Store/MSIX build uses a manifest
   Windows startup task; the standalone build uses the `HKCU...\Run` registry key.
   Both are disabled by default and both read back Windows' resulting state.
-- **Local-only by choice.** No account system or sync was the point, not a shortcut —
+- **Local-only by choice.** No account system or sync was the point, not a shortcut;
   it keeps the app private, offline, and instant.
 
 ## Install
@@ -102,7 +102,7 @@ distribution is signed by Microsoft, installs cleanly, and updates automatically
 Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download) on Windows 10/11.
 
 ```powershell
-git clone https://github.com/<your-username>/silent-progress.git
+git clone https://github.com/henockasmare/silent-progress.git
 cd silent-progress
 dotnet build src/AmbientGoals/AmbientGoals.csproj
 dotnet run --project src/AmbientGoals/AmbientGoals.csproj
@@ -124,7 +124,7 @@ To build the unsigned x64 Microsoft Store package (requires a Windows 10/11 SDK 
 This publishes a Release `win-x64` build, stages the MSIX manifest and visual assets,
 validates the package structure, and produces an upload archive at
 `dist/Store/SilentProgress_0.1.0.0_x64.msixupload`. The inner MSIX is intentionally
-unsigned — the Microsoft Store applies the production signature tied to the reserved
+unsigned; the Microsoft Store applies the production signature tied to the reserved
 Partner Center identity.
 
 ## License
